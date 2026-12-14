@@ -1,0 +1,9 @@
+calc.rak|com.retrix.rak.calculator|Calculator|2.1|1901099|Tools|Basic and scientific calculator with history.
+calendar.rak|com.retrix.rak.calendar|Calendar|2.1|2163600|Office|Month view with saved events and reminders.
+camera.rak|com.retrix.rak.camera|Camera|1.0|37912|Photo|Take photos and videos.
+clock.rak|com.retrix.rak.clock|Clock|2.1|3319614|Tools|Clock, alarms, world clock, stopwatch and timer.
+compass.rak|com.retrix.rak.compass|Compass|1.0|25342|Tools|Shows which way you are facing.
+doom.rak|com.retrix.doom|Doom|1.2|5931963|Games|Classic Doom (shareware), landscape, multi-threaded, touch controls. Use Back or Home to leave.
+gallery.rak|com.retrix.rak.gallery|Gallery|1.0|35352|Photo|See your photos and videos.
+notes.rak|com.retrix.rak.notes|Notes|1.0|1892320|Office|Write and keep notes.
+wikipedia.rak|com.retrix.wikipedia|Wikipedia|1.2|11680|Reading|Search and read the real Wikipedia.

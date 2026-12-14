@@ -1,0 +1,10 @@
+# One line per app: package id=Category (max 11 letters). Apps not listed here use "category=" from their manifest, else "Apps".
+com.retrix.doom=Games
+com.retrix.rak.calculator=Tools
+com.retrix.rak.clock=Tools
+com.retrix.rak.compass=Tools
+com.retrix.rak.calendar=Office
+com.retrix.rak.notes=Office
+com.retrix.rak.camera=Photo
+com.retrix.rak.gallery=Photo
+com.retrix.wikipedia=Reading

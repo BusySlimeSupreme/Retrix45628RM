@@ -1,0 +1,9 @@
+calc.rak
+calendar.rak
+camera.rak
+clock.rak
+compass.rak
+doom.rak
+gallery.rak
+notes.rak
+wikipedia.rak
